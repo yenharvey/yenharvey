@@ -1,14 +1,14 @@
 {
   "projects": {
     "acghub": {
-      "commits": 1923,
+      "commits": 1951,
       "lines": {
         "Python": 758,
-        "Rust": 233748,
+        "Rust": 233866,
         "JavaScript": 900,
         "TypeScript": 158722,
         "C++": 369,
-        "Dart": 85353,
+        "Dart": 144958,
         "Java": 2,
         "Kotlin": 121,
         "Swift": 33,
@@ -30,13 +30,13 @@
       }
     },
     "qingjian": {
-      "commits": 923,
+      "commits": 950,
       "lines": {
         "C++": 2161,
         "JavaScript": 65,
-        "Kotlin": 11873,
+        "Kotlin": 11945,
         "Python": 2333,
-        "Rust": 174053
+        "Rust": 174546
       }
     },
     "bling": {
@@ -55,21 +55,22 @@
     }
   },
   "languages": {
-    "repos": 92,
+    "repos": 95,
     "lines": {
-      "TypeScript": 588975,
-      "JavaScript": 113655,
-      "Rust": 1158315,
-      "C++": 433668,
-      "Dart": 116221,
-      "Java": 167768,
-      "Kotlin": 12460,
-      "Swift": 121728,
-      "Svelte": 9064,
-      "Python": 124232,
+      "TypeScript": 607532,
+      "JavaScript": 116939,
+      "Rust": 1183016,
+      "C++": 447028,
+      "Dart": 175826,
+      "Java": 174679,
+      "Kotlin": 12533,
+      "Swift": 129529,
+      "Svelte": 9071,
+      "Python": 127669,
       "C": 969,
       "SQL": 2109,
-      "Go": 212100
+      "Go": 212100,
+      "C#": 5108
     }
   },
   "blog": [
@@ -99,5 +100,5 @@
       "date": "2025-10-19"
     }
   ],
-  "updated_at": "2026-11-15"
+  "updated_at": "2026-11-22"
 }
