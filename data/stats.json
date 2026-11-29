@@ -30,13 +30,13 @@
       }
     },
     "qingjian": {
-      "commits": 950,
+      "commits": 1033,
       "lines": {
         "C++": 2161,
         "JavaScript": 65,
-        "Kotlin": 11945,
-        "Python": 2333,
-        "Rust": 174546
+        "Kotlin": 12050,
+        "Python": 2475,
+        "Rust": 187759
       }
     },
     "bling": {
@@ -55,18 +55,18 @@
     }
   },
   "languages": {
-    "repos": 95,
+    "repos": 97,
     "lines": {
-      "TypeScript": 607532,
-      "JavaScript": 116939,
-      "Rust": 1183016,
-      "C++": 447028,
+      "TypeScript": 608481,
+      "JavaScript": 117877,
+      "Rust": 1204410,
+      "C++": 450702,
       "Dart": 175826,
-      "Java": 174679,
-      "Kotlin": 12533,
-      "Swift": 129529,
-      "Svelte": 9071,
-      "Python": 127669,
+      "Java": 181963,
+      "Kotlin": 12638,
+      "Swift": 135196,
+      "Svelte": 9212,
+      "Python": 128905,
       "C": 969,
       "SQL": 2109,
       "Go": 212100,
@@ -100,5 +100,5 @@
       "date": "2025-10-19"
     }
   ],
-  "updated_at": "2026-11-22"
+  "updated_at": "2026-11-29"
 }
