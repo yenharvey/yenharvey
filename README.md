@@ -74,7 +74,7 @@ One person, one platform, twelve repositories. Everything below is written and o
 | **Bling Atelier** | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/-Rust-000?logo=rust&logoColor=white) | ![private](https://img.shields.io/badge/-private-6E7681) | 12k TypeScript · 12k Rust | AI product-image generation fused with a lightweight ERP (SPU / SKU, assets, render history, inventory) for apparel sellers. |
 | **Bank receipt RPA** | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white) | ![private](https://img.shields.io/badge/-private-6E7681) | 3k Python | Automated download and archival of bank receipts from multiple Chinese banks, with task queue, dashboard and object-storage upload. Built for finance operations at work. |
 
-<sub>Lines are code only (tokei, no config / markup / vendored code). Updated 2026-11-29.</sub>
+<sub>Lines are code only (tokei, no config / markup / vendored code). Updated 2026-12-06.</sub>
 
 ## 📦 Open source
 
